@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Evo Battle | The Ultimate eSports App</title>
+    <style>
+        /* Base Styles */
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #0b0c10;
+            color: #c5c6c7;
+            line-height: 1.6;
+        }
+        
+        h1, h2, h3 {
+            color: #ffffff;
+        }
+
+        /* Container */
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Hero Section */
+        .hero {
+            text-align: center;
+            padding: 100px 20px;
+            background: linear-gradient(rgba(11, 12, 16, 0.9), rgba(11, 12, 16, 0.9)), url('https://images.unsplash.com/photo-1542751371-adc38448a05e?ixlib=rb-1.2.1&auto=format&fit=crop&w=1950&q=80') center/cover;
+            border-bottom: 3px solid #66fcf1;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .hero h1 span {
+            color: #66fcf1;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 600px;
+            margin: 0 auto 30px auto;
+        }
+
+        /* Download Button */
+        .btn-download {
+            display: inline-block;
+            background-color: #66fcf1;
+            color: #0b0c10;
+            padding: 15px 40px;
+            font-size: 1.2rem;
+            font-weight: bold;
+            text-decoration: none;
+            border-radius: 5px;
+            text-transform: uppercase;
+            transition: all 0.3s ease;
+            box-shadow: 0 0 15px rgba(102, 252, 241, 0.5);
+        }
+
+        .btn-download:hover {
+            background-color: #45a29e;
+            color: #ffffff;
+            box-shadow: 0 0 25px rgba(102, 252, 241, 0.8);
+            transform: translateY(-2px);
+        }
+
+        /* Features Section */
+        .features {
+            padding: 60px 0;
+            text-align: center;
+        }
+
+        .features-grid {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            margin-top: 40px;
+        }
+
+        .feature-card {
+            background-color: #1f2833;
+            width: 30%;
+            min-width: 250px;
+            padding: 30px;
+            margin: 15px;
+            border-radius: 8px;
+            box-sizing: border-box;
+            border-top: 3px solid #45a29e;
+        }
+
+        .feature-card h3 {
+            color: #66fcf1;
+        }
+
+        /* Installation Guide */
+        .install-guide {
+            background-color: #1f2833;
+            padding: 60px 0;
+        }
+
+        .install-guide h2 {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .steps {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+        }
+
+        .step {
+            width: 30%;
+            min-width: 250px;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .step-number {
+            background-color: #66fcf1;
+            color: #0b0c10;
+            width: 40px;
+            height: 40px;
+            line-height: 40px;
+            border-radius: 50%;
+            font-size: 1.2rem;
+            font-weight: bold;
+            margin: 0 auto 15px auto;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 30px;
+            background-color: #0b0c10;
+            border-top: 1px solid #1f2833;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Hero Section -->
+    <div class="hero">
+        <div class="container">
+            <h1>Step into the Arena with <span>Evo Battle</span></h1>
+            <p>The ultimate mobile eSports platform. Compete in daily tournaments, climb the leaderboards, and win real rewards.</p>
+            <!-- IMPORTANT: Ensure 'Evo_battle.apk' matches your actual file name -->
+            <a href="Evo_battle.apk" download="Evo_battle.apk" class="btn-download">Download APK Now</a>
+            <p style="font-size: 0.9rem; margin-top: 15px; color: #888;">Version 1.0.4 | Android 8.0+</p>
+        </div>
+    </div>
+
+    <!-- Features Section -->
+    <div class="features container">
+        <h2>Why Play Evo Battle?</h2>
+        <div class="features-grid">
+            <div class="feature-card">
+                <h3>Real-Time Tournaments</h3>
+                <p>Join matches instantly. Play solo or squad up with friends in high-stakes daily brackets.</p>
+            </div>
+            <div class="feature-card">
+                <h3>Massive Prize Pools</h3>
+                <p>Dominate the competition and turn your gaming skills into real-world rewards and exclusive gear.</p>
+            </div>
+            <div class="feature-card">
+                <h3>Fair Play Anticheat</h3>
+                <p>Experience true competitive integrity with our state-of-the-art matchmaking and anti-cheat systems.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Installation Guide Section -->
+    <div class="install-guide">
+        <div class="container">
+            <h2>How to Install the APK</h2>
+            <div class="steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h3>Download</h3>
+                    <p>Tap the download button above to save the <strong>Evo_battle.apk</strong> file to your device.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h3>Allow Unknown Sources</h3>
+                    <p>Go to your phone's <strong>Settings > Security</strong> and enable installations from "Unknown Sources".</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h3>Install & Play</h3>
+                    <p>Open your file manager, tap the downloaded APK, hit install, and launch the game!</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Evo Battle eSports. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
